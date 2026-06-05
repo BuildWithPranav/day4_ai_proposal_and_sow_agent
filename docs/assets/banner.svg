@@ -1,0 +1,75 @@
+<svg width="1600" height="620" viewBox="0 0 1600 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Proposal and SOW Generator Agent</title>
+  <desc id="desc">Production-grade AI automation backend for turning call transcripts into proposal and statement of work drafts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.52" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="220" y1="140" x2="1350" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="620" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="32" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="620" rx="28" fill="url(#bg)"/>
+  <circle cx="1360" cy="100" r="220" fill="#2563EB" opacity="0.12"/>
+  <circle cx="1450" cy="510" r="180" fill="#22C55E" opacity="0.08"/>
+  <circle cx="230" cy="520" r="150" fill="#A855F7" opacity="0.10"/>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="78" width="1460" height="464" rx="28" fill="url(#accent)" stroke="rgba(255,255,255,0.12)"/>
+  </g>
+
+  <rect x="120" y="122" width="176" height="42" rx="21" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="208" y="149" text-anchor="middle" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">AI AUTOMATION</text>
+
+  <text x="120" y="238" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700">
+    Proposal &amp; SOW Generator Agent
+  </text>
+
+  <text x="120" y="294" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    Turn discovery call transcripts into client-ready proposals, approval workflows,
+  </text>
+  <text x="120" y="332" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    and fast sales delivery pipelines with FastAPI, Celery, Redis, and OpenAI.
+  </text>
+
+  <g>
+    <rect x="120" y="388" width="168" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="204" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">FastAPI</text>
+
+    <rect x="304" y="388" width="154" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="381" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Celery</text>
+
+    <rect x="474" y="388" width="138" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="543" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Redis</text>
+
+    <rect x="628" y="388" width="160" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="708" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">OpenAI</text>
+
+    <rect x="804" y="388" width="146" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="877" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Slack</text>
+
+    <rect x="966" y="388" width="174" height="46" rx="23" fill="#111827" stroke="#334155"/>
+    <text x="1053" y="417" text-anchor="middle" fill="#E5E7EB" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">SendGrid</text>
+  </g>
+
+  <g>
+    <rect x="1180" y="165" width="250" height="235" rx="22" fill="#0B1220" stroke="#1E293B"/>
+    <text x="1212" y="205" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">PIPELINE SNAPSHOT</text>
+    <text x="1212" y="250" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">1. Ingest Transcript</text>
+    <text x="1212" y="285" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">2. Extract Needs</text>
+    <text x="1212" y="320" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">3. Draft Proposal</text>
+    <text x="1212" y="355" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">4. Approve &amp; Send</text>
+  </g>
+
+  <text x="120" y="500" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="22">
+    Production-ready backend starter for AI automation agencies, freelancers, and SaaS founders.
+  </text>
+</svg>

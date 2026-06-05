@@ -1,0 +1,98 @@
+# {{ extraction.proposal_title }}
+
+**Prepared for:** {{ deal.company_name }}  
+**Primary contact:** {{ deal.contact_name or extraction.client_contact or "Not specified" }}  
+**Prepared on:** {{ generated_at }}
+
+## 1. Executive Summary
+{{ extraction.executive_summary }}
+
+This proposal outlines a production-ready implementation focused on compressing the discovery-call-to-proposal cycle, reducing sales drag, and increasing close probability through fast, high-quality delivery.
+
+## 2. Client Pain Points
+{% for item in extraction.pain_points %}
+- {{ item }}
+{% endfor %}
+
+## 3. Business Goals
+{% for item in extraction.business_goals %}
+- {{ item }}
+{% endfor %}
+
+## 4. Proposed Solution
+We will design and implement an AI-powered Proposal & SOW Generator Agent that:
+
+{% for item in extraction.deliverables %}
+- {{ item }}
+{% endfor %}
+
+### Core MVP Components
+- Transcript ingestion pipeline for discovery calls.
+- Structured requirement extraction engine.
+- Template matching layer for service-specific proposal generation.
+- Human approval workflow via Slack or secure review link.
+- Final proposal export pipeline for delivery to the client.
+
+## 5. Project Scope of Work
+### In Scope
+- Discovery-call transcript ingestion API.
+- LLM-powered requirement extraction.
+- Proposal/SOW draft generation logic.
+- Internal review and approval workflow.
+- Core notifications and audit trail.
+- Deployment-ready FastAPI backend and worker setup.
+
+### Out of Scope
+- Full CRM bi-directional sync unless explicitly requested.
+- Custom legal review logic.
+- Multi-language document generation.
+- Electronic signature workflow.
+
+## 6. Constraints & Assumptions
+{% if extraction.constraints %}
+{% for item in extraction.constraints %}
+- {{ item }}
+{% endfor %}
+{% else %}
+- Client will provide transcript access or forwarding from Zoom/Fireflies.
+- Final pricing and legal language will be approved by the delivery team.
+- Proposal templates and service descriptions will be supplied or refined during onboarding.
+{% endif %}
+
+## 7. Timeline
+**Target timeline:** {{ timeline }}
+
+Recommended delivery plan:
+- Week 1: Finalize templates, approval rules, and data contracts.
+- Week 2: Build transcript ingestion and extraction pipeline.
+- Week 3: Implement draft generation, review UI, and notifications.
+- Week 4: Hardening, QA, and deployment.
+
+## 8. Commercial Structure
+**Indicative budget:** {{ budget }}
+
+Pricing can be structured as:
+- One-time implementation fee
+- Monthly maintenance/hosting retainer
+- Optional per-proposal or per-seat usage pricing
+
+## 9. Risks & Mitigations
+{% if extraction.risk_flags %}
+{% for item in extraction.risk_flags %}
+- {{ item }}
+{% endfor %}
+{% else %}
+- No major blockers identified during discovery.
+{% endif %}
+
+## 10. Acceptance Criteria
+- Proposal drafts generated in under 5 minutes after transcript availability.
+- Internal team can review and approve in one click.
+- Output quality is good enough for 80%+ first-pass acceptance.
+- System maintains an audit trail for transcript, extraction, and approvals.
+
+## 11. Next Steps
+1. Approve scope and commercials.
+2. Share proposal templates, brand language, and approval contacts.
+3. Confirm transcript source (Zoom, Fireflies, or manual upload).
+4. Begin implementation.

@@ -1,0 +1,21 @@
+{
+  "deal": {
+    "external_id": "deal-acme-001",
+    "company_name": "Acme Growth Labs",
+    "contact_name": "Rohan Mehta",
+    "contact_email": "rohan@acmegrowthlabs.com",
+    "industry": "agency",
+    "service_interest": "AI proposal automation",
+    "sales_owner": "founder"
+  },
+  "raw_text": "Founder: Thanks for joining. We currently handle around 35 discovery calls a month and the biggest pain is proposal turnaround.\nClient: Yes, after the call our team manually writes proposals and SOWs. It takes 1 to 2 days and prospects go cold.\nFounder: What would success look like?\nClient: We want proposals out within 5 minutes of the call if possible. We also want Slack approval before anything is sent.\nFounder: Any transcript tools already in place?\nClient: We use Fireflies for most meetings and Zoom for some.\nFounder: What deliverables do you expect?\nClient: Transcript analysis, extraction of budget, timeline, goals, pain points, then a proposal draft and SOW draft that our ops manager can approve.\nFounder: Budget?\nClient: Budget: 3k to 5k setup and then a monthly maintenance retainer.\nFounder: Timeline?\nClient: Timeline: we want this live in 3 weeks.\nFounder: Any constraints?\nClient: We need clean formatting, secure handling, and room to add HubSpot later.\n",
+  "source": "fireflies",
+  "call_title": "Acme Growth Labs discovery call",
+  "speaker_metadata": {
+    "speakers": ["Founder", "Client"]
+  },
+  "source_metadata": {
+    "meeting_id": "ff-demo-001"
+  },
+  "auto_process": true
+}

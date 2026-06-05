@@ -1,0 +1,33 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Workflow Overview Preview</title>
+  <desc id="desc">Mock workflow diagram for the proposal and statement of work automation pipeline.</desc>
+  <rect width="1200" height="760" rx="28" fill="#0F172A"/>
+  <text x="80" y="110" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Workflow Overview</text>
+  <text x="80" y="150" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="22">From discovery call transcript to approved client-facing proposal.</text>
+
+  <rect x="80" y="220" width="220" height="120" rx="22" fill="#111827" stroke="#1E293B"/>
+  <text x="110" y="270" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Step 1</text>
+  <text x="110" y="308" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Ingest Transcript</text>
+
+  <rect x="360" y="220" width="220" height="120" rx="22" fill="#111827" stroke="#1E293B"/>
+  <text x="390" y="270" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Step 2</text>
+  <text x="390" y="308" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Extract Needs</text>
+
+  <rect x="640" y="220" width="220" height="120" rx="22" fill="#111827" stroke="#1E293B"/>
+  <text x="670" y="270" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Step 3</text>
+  <text x="670" y="308" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Draft Proposal</text>
+
+  <rect x="920" y="220" width="220" height="120" rx="22" fill="#111827" stroke="#1E293B"/>
+  <text x="950" y="270" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Step 4</text>
+  <text x="950" y="308" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Approve &amp; Send</text>
+
+  <path d="M300 280H360" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M580 280H640" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M860 280H920" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+
+  <rect x="100" y="430" width="1000" height="220" rx="26" fill="#111827" stroke="#1E293B"/>
+  <text x="140" y="484" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Commercial ROI</text>
+  <text x="140" y="530" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="24">• Reduce proposal turnaround from 24-48 hours to minutes</text>
+  <text x="140" y="570" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="24">• Improve close rate by striking while buying intent is highest</text>
+  <text x="140" y="610" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="24">• Standardize delivery quality with reusable templates and approvals</text>
+</svg>
